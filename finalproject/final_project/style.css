@@ -632,3 +632,290 @@ input:focus-visible {
     transform: none;
   }
 }
+/* ---------- PASTEL THEME ---------- */
+
+:root {
+  --background: #fff7fa;
+  --surface: #ffffff;
+  --text: #44313b;
+  --muted: #6d5361;
+
+  /* These override the previous purple theme. */
+  --purple: #a33365;
+  --purple-dark: #7d244c;
+
+  --border: #a98093;
+  --focus: #005fcc;
+
+  --pink: #ffe3ee;
+  --blue: #e4f2ff;
+  --yellow: #fff5cd;
+  --green: #e5f4e8;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+}
+
+/* ---------- PHOTO BANNER ---------- */
+
+header {
+  padding: 30px max(24px, calc((100% - 1160px) / 2));
+  border-bottom: 6px solid #f2bbd0;
+  background: #fff0f6;
+  color: var(--text);
+}
+
+.banner {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: stretch;
+
+  margin-bottom: 26px;
+  overflow: hidden;
+
+  border: 2px solid #f0c6d7;
+  border-radius: 26px;
+  background: white;
+  box-shadow: 0 8px 24px rgb(131 56 88 / 7%);
+}
+
+.banner-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(24px, 4vw, 44px);
+}
+
+.banner-label {
+  margin: 0 0 16px;
+  color: #96315d;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.banner h1 {
+  margin: 0 0 18px;
+  color: #77314f;
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+}
+
+.banner-text > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.banner-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  max-height: 480px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ---------- NAVIGATION ---------- */
+
+nav a {
+  border-color: #a33365;
+  background: white;
+  color: #87274f;
+}
+
+nav a:hover {
+  background: #ffe3ee;
+}
+
+nav a[aria-current="page"] {
+  border-color: #a33365;
+  background: #ffd8e8;
+  color: #70203f;
+}
+
+/* ---------- WHITE CONTENT PANELS ---------- */
+
+section {
+  border-color: #efd5e0;
+  background: white;
+  box-shadow: 0 8px 28px rgb(131 56 88 / 5%);
+}
+
+h2 {
+  color: #873053;
+}
+
+#message {
+  border-color: #a33365;
+  background: #fff0f6;
+  color: #772347;
+}
+
+/* ---------- PASTEL HOME CARDS ---------- */
+
+article {
+  border-color: #efc6d7;
+  border-top-color: #a33365;
+  background: var(--pink);
+}
+
+article:nth-child(2) {
+  border-color: #bdd7ed;
+  border-top-color: #3c6e96;
+  background: var(--blue);
+}
+
+article:nth-child(3) {
+  border-color: #e9d99d;
+  border-top-color: #92701c;
+  background: var(--yellow);
+}
+
+article:nth-child(4) {
+  border-color: #bfdcc6;
+  border-top-color: #467755;
+  background: var(--green);
+}
+
+article a {
+  border-color: #a33365;
+  background: white;
+  color: #87274f;
+}
+
+article a:hover {
+  background: #a33365;
+  color: white;
+}
+
+/* ---------- FORMS ---------- */
+
+form {
+  border-color: #edccda;
+  background: #fff6fa;
+}
+
+input {
+  border-color: #a98093;
+  background: white;
+  color: var(--text);
+}
+
+input:hover {
+  border-color: #a33365;
+}
+
+input::placeholder {
+  color: #79616d;
+}
+
+input[type="file"]::file-selector-button {
+  border-color: #a33365;
+  background: #ffe3ee;
+  color: #772347;
+}
+
+/* ---------- LARGE PINK BUTTONS ---------- */
+
+button {
+  border-color: #a33365;
+  background: #a33365;
+  color: white;
+}
+
+button:hover {
+  border-color: #7d244c;
+  background: #7d244c;
+}
+
+.actions button {
+  border-color: #a33365;
+  background: #ffe3ee;
+  color: #772347;
+}
+
+.actions button:hover {
+  background: #ffd1e3;
+  color: #70203f;
+}
+
+button:disabled {
+  border-color: #71616a;
+  background: #71616a;
+  color: white;
+}
+
+input[type="checkbox"] {
+  accent-color: #a33365;
+}
+
+/* ---------- ENTRIES AND TOTALS ---------- */
+
+.entries li {
+  border-color: #edd3de;
+  background: #fffafd;
+}
+
+.completed {
+  border-color: #94b7a2 !important;
+  background: var(--green) !important;
+}
+
+.completed .entry-text {
+  color: #40594a;
+}
+
+#macro-totals {
+  border-color: #b7d2e9;
+  background: var(--blue);
+  color: #305777;
+}
+
+.remove-button {
+  border-color: #9b3547;
+  background: white;
+  color: #9b3547;
+}
+
+.remove-button:hover {
+  border-color: #7e2637;
+  background: #7e2637;
+  color: white;
+}
+
+.note {
+  border-left-color: #a33365;
+  background: #fff0f6;
+  color: var(--muted);
+}
+
+footer {
+  border-top: 2px solid #efc6d7;
+  background: #ffe3ee;
+  color: #704056;
+}
+
+/* ---------- SMALLER SCREENS ---------- */
+
+@media (max-width: 760px) {
+  header {
+    padding: 20px 16px;
+  }
+
+  .banner {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-text {
+    padding: 26px;
+  }
+
+  .banner-image {
+    height: 230px;
+    min-height: 0;
+    max-height: none;
+  }
+}
