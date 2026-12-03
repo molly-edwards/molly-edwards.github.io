@@ -905,3 +905,330 @@ footer {
 
 
   }
+  /* ---------- RESPONSIVE LAYOUT ---------- */
+
+/* Prevent long text and attachments from stretching the page. */
+main,
+section,
+.banner,
+.banner-text,
+article,
+form,
+.entries li {
+  min-width: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+nav a,
+article a {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+input,
+button,
+a {
+  touch-action: manipulation;
+}
+
+/* Comfortable content width on computers. */
+main {
+  width: 100%;
+  max-width: 1220px;
+  margin-inline: auto;
+}
+
+.banner {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+
+.cards,
+form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+input {
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* Keep navigation buttons evenly spaced. */
+nav {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+nav a {
+  min-height: 58px;
+  padding: 12px;
+}
+
+nav a:last-child {
+  grid-column: auto;
+}
+
+/* ---------- TABLETS AND SMALL LAPTOPS ---------- */
+
+@media (max-width: 1000px) {
+  header {
+    padding: 28px 24px;
+  }
+
+  main {
+    padding: 24px;
+  }
+
+  .banner-text {
+    padding: 28px;
+  }
+
+  .banner h1 {
+    font-size: 2.2rem;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    flex: 1 1 145px;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .actions button {
+    flex: 1 1 180px;
+  }
+
+  .actions label {
+    flex: 1 1 220px;
+    margin-left: 0;
+  }
+}
+
+/* ---------- PHONES ---------- */
+
+@media (max-width: 760px) {
+  header {
+    padding: 18px 16px 22px;
+  }
+
+  main {
+    padding: 20px 14px 36px;
+  }
+
+  section {
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  /* Stack the banner text and photo. */
+  .banner {
+    grid-template-columns: minmax(0, 1fr);
+    margin-bottom: 20px;
+    border-radius: 20px;
+  }
+
+  .banner-text {
+    padding: 26px 22px;
+  }
+
+  .banner h1 {
+    font-size: clamp(1.9rem, 7vw, 2.5rem);
+    letter-spacing: -0.5px;
+  }
+
+  .banner-label {
+    font-size: 0.8rem;
+    letter-spacing: 1.3px;
+  }
+
+  .banner-text > p:last-child {
+    font-size: 1rem;
+  }
+
+  .banner-image {
+    width: 100%;
+    height: 210px;
+    min-height: 0;
+    max-height: none;
+    object-fit: cover;
+  }
+
+  /* Two large navigation buttons per row. */
+  nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  nav a {
+    min-height: 56px;
+    padding: 12px 8px;
+    font-size: 1rem;
+  }
+
+  nav a:last-child {
+    grid-column: 1 / -1;
+  }
+
+  /* Stack cards and form fields. */
+  .cards,
+  form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .cards {
+    margin-block: 22px;
+  }
+
+  article {
+    padding: 22px;
+  }
+
+  article a {
+    width: 100%;
+    min-height: 54px;
+  }
+
+  form {
+    padding: 20px 16px;
+  }
+
+  form label {
+    width: 100%;
+  }
+
+  /* Large text also prevents automatic input zoom on iPhones. */
+  input {
+    width: 100%;
+    min-height: 56px;
+    font-size: 1rem;
+  }
+
+  input[type="file"] {
+    font-size: 1rem;
+  }
+
+  input[type="file"]::file-selector-button {
+    display: block;
+    margin: 0 0 10px;
+  }
+
+  form > button[type="submit"] {
+    width: 100%;
+    min-height: 58px;
+  }
+
+  /* Stack Save, Load, and date controls. */
+  .actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .actions button,
+  .actions label {
+    width: 100%;
+    margin: 0;
+    grid-column: auto;
+  }
+
+  /* Keep saved entries readable without squeezing their buttons. */
+  .entries li {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .entries li > .entry-text {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .entries li > .check-label {
+    flex: none;
+    align-items: flex-start;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .check-label input[type="checkbox"] {
+    margin-top: 4px;
+  }
+
+  .check-label .entry-text {
+    min-width: 0;
+  }
+
+  .entries li > a {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #a33365;
+    background: white;
+    overflow-wrap: anywhere;
+  }
+
+  .remove-button {
+    width: 100%;
+    min-height: 50px;
+  }
+
+  #macro-totals {
+    padding: 16px;
+    font-size: 1.05rem;
+    line-height: 1.9;
+  }
+
+  .note {
+    padding: 16px;
+    font-size: 0.95rem;
+  }
+
+  footer {
+    padding: 22px 16px;
+  }
+}
+
+/* ---------- VERY NARROW SCREENS ---------- */
+
+@media (max-width: 360px) {
+  nav {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  nav a:last-child {
+    grid-column: auto;
+  }
+
+  section {
+    padding: 18px 14px;
+  }
+
+  .banner-text {
+    padding: 22px 18px;
+  }
+}
